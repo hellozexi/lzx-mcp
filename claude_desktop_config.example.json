@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "demo-server": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/bytedance/workingspace/lzx-mcp",
+        "run",
+        "demo-mcp-server"
+      ]
+    }
+  }
+}
